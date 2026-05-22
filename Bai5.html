@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <script>
+        let tienGoc = Number(prompt("Nhập vào số tiền muốn gửi: "));
+        let soThang = Number(prompt("Nhập vào số tháng gửi: "));
+        let laiSuat = Number(prompt("Nhập vào lãi suất hàng tháng: "));
+        if (!Number.isFinite(tienGoc)
+        ||!Number.isFinite(soThang)
+        ||!Number.isFinite(laiSuat)
+        ||tienGoc<0
+        ||soThang<0
+        ||laiSuat<0) 
+        {
+            console.log("Dữ liệu nhập vào không hợp lệ");
+        }
+        else {
+            let soTienLai;
+            let laiSuatTinh = laiSuat/100;
+            let tienGocHienTai=tienGoc;
+            for(let i=1;i<=soThang;i++) {
+                tienGocHienTai += tienGocHienTai*laiSuatTinh;
+            }
+            soTienLai = tienGocHienTai - tienGoc;
+            console.log(soTienLai.toFixed(1));
+        }
+    </script>
+</body>
+</html>

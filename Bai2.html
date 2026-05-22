@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <script>
+    let numbers = Number(prompt("Nhập vào số lượng phần tử: "));
+    if (!Number.isInteger(numbers)||numbers<0) {
+        alert("Dữ liệu nhập vào không hợp lệ.");
+    }
+    else {
+        let ketQua = 1;
+        for (let i=2; i<=numbers; i++) {
+            ketQua *= i;
+        }
+        console.log(ketQua);
+    }
+    </script>
+</body>
+</html>

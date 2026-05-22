@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <script>
+        for(let i=1;i<=5;i++) {
+            let dongHienTai="";
+            for(let j=1;j<=i;j++) {
+                dongHienTai+="*";
+            }
+            console.log(dongHienTai);
+        }
+        console.log("");
+        for(let i=1;i<=5;i++) {
+            let dongHienTai="";
+            for(let j=1;j<=5-i+1;j++) {
+                dongHienTai+="*";
+            }
+            console.log(dongHienTai);
+        }
+        console.log("");
+        for(let i=1;i<=5;i++) {
+            let dongHienTai="";
+            for(let k=1;k<=5-i;k++) {
+                dongHienTai += " ";
+            }
+            for(let j=1;j<=i;j++) {
+                 dongHienTai += "*";
+            }
+            console.log(dongHienTai);
+        }
+        console.log("");
+        for(let i=1;i<=5;i++) {
+            let dongHienTai="";
+            for(let k=1;k<=i-1;k++) {
+                dongHienTai += " ";
+            }
+            for(let j=1;j<=5-i+1;j++) {
+                dongHienTai += "*";
+            }
+            console.log(dongHienTai);
+        }
+    </script>
+</body>
+</html>

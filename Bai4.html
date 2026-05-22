@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <script>
+        for(let i=1;i<=7;i++) {
+            let dongHienTai="";
+            if (i===1||i===7) {
+                for(let j=1;j<=20;j++) {
+                    dongHienTai += "*";
+                }
+            }
+            else {
+                dongHienTai+= "*";
+                for(let k=1;k<=18;k++) {
+                    dongHienTai += " ";
+                }
+                dongHienTai += "*";
+            }
+            console.log(dongHienTai, i); 
+        }
+    </script>
+</body>
+</html>
